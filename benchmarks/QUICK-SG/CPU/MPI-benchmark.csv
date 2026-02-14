@@ -1,0 +1,13 @@
+input, CPU numbers, time/seconds
+morphine B3LYP/6-31G** SCF 40 atoms, 8, 182.890158000
+morphine B3LYP/6-31G** SCF 40 atoms, 16, 102.263409000
+morphine B3LYP/6-31G** SCF 40 atoms, 32, 57.079560000
+psb5 B3LYP/6-31G** SCF 22 atoms, 8, 21.832869000
+psb5 B3LYP/6-31G** SCF 22 atoms, 16, 13.854713000
+psb5 B3LYP/6-31G** SCF 22 atoms, 32, 10.126592000
+taxol B3LYP/6-31G** SCF 110 atoms, 8, 1292.093074000
+taxol B3LYP/6-31G** SCF 110 atoms, 16, 712.032629000
+taxol B3LYP/6-31G** SCF 110 atoms, 32, 440.460593000
+valinomycin B3LYP/6-31G** SCF 168 atoms, 8, 2502.149431000
+valinomycin B3LYP/6-31G** SCF 168 atoms, 16, 1274.120146000
+valinomycin B3LYP/6-31G** SCF 168 atoms, 32, 730.618153000
